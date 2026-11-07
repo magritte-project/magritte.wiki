@@ -13,5 +13,4 @@ Releasing a new version of Magritte is a multi-step process mostly run on CI:
   - Fill in the release notes
 4. Wait for the release workflow to start on github
 5. Approve the pending publish to PyPI step
-6. Approve the pending publish to NPM step
-7. Approve the staged packages on [npmjs.com](https://www.npmjs.com/)
+6. Approve the staged packages on [npmjs.com](https://www.npmjs.com/)
